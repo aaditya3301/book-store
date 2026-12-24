@@ -190,7 +190,7 @@ function loadContent(department) {
     `;
 }
 
-document.getElementById("registrationForm").addEventListener("submit", function (event) {
+document.getElementById("registrationForm")?.addEventListener("submit", function (event) {
     event.preventDefault();
 
     const fullName = document.getElementById("fullName").value;
@@ -223,6 +223,13 @@ document.getElementById("registrationForm").addEventListener("submit", function 
          return; 
      }
 
-    alert("Registration successful!");
-    this.submit();
+    alert("Demo validation passed. No account was created and no data was submitted.");
+    this.reset();
+});
+
+
+document.getElementById("loginForm")?.addEventListener("submit", event => {
+    event.preventDefault();
+    alert("Demo only. No account authentication or data submission.");
+    event.currentTarget.reset();
 });

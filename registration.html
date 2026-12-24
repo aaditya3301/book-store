@@ -42,23 +42,24 @@
 
         <main class="main-content" id="mainContent">
             <h1>Registration</h1>
-            <form id="registrationForm">
+            <form onsubmit="return false;" autocomplete="off" id="registrationForm">
+            <p>Demo only. Do not enter real passwords or personal details.</p>
                 <div class="form-group">
                     <label for="fullName">Name:</label>
-                    <input type="text" id="fullName" name="fullName" required>
+                    <input type="text" id="fullName" required>
                 </div>
                 <div class="form-group">
                     <label for="password">Password:</label>
-                    <input type="password" id="password" name="password" required>
+                    <input type="password" id="password" required>
                 </div>
                 <div class="form-group">
                     <label for="email">Email:</label>
-                    <input type="text" id="email" name="email" required>
+                    <input type="text" id="email" required>
                 </div>
                 <div class="form-group dob-section">
                     <label>Date of Birth:</label>
                     <div>
-                        <select id="dobDay" name="dobDay" required>
+                        <select id="dobDay" required>
                             <option value="">Day</option>
                             <script>
                                 for (let i = 1; i <= 31; i++) {
@@ -66,7 +67,7 @@
                                 }
                             </script>
                         </select>
-                        <select id="dobMonth" name="dobMonth" required>
+                        <select id="dobMonth" required>
                             <option value="">Month</option>
                          
                             <script>
@@ -76,7 +77,7 @@
                                 });
                             </script>
                         </select>
-                        <select id="dobYear" name="dobYear" required>
+                        <select id="dobYear" required>
                             <option value="">Year</option>
                           
                             <script>
@@ -90,18 +91,18 @@
                 </div>
                 <div class="form-group languages-known">
                     <label>Languages Known:</label>
-                    <label><input type="checkbox" name="language" value="hindi"> Hindi</label>
-                    <label><input type="checkbox" name="language" value="english"> English</label>
-                    <label><input type="checkbox" name="language" value="telugu"> Telugu</label>
-                    <label><input type="checkbox" name="language" value="tamil"> Tamil</label>
+                    <label><input type="checkbox" value="hindi"> Hindi</label>
+                    <label><input type="checkbox" value="english"> English</label>
+                    <label><input type="checkbox" value="telugu"> Telugu</label>
+                    <label><input type="checkbox" value="tamil"> Tamil</label>
                 </div>
                 <div class="form-group">
                     <label for="address">Address:</label>
-                    <textarea id="address" name="address" required></textarea>
+                    <textarea id="address" required></textarea>
                 </div>
                 <div class="form-group">
                     <label for="phone">Phone Number:</label>
-                    <input type="tel" id="phone" name="phone" required>
+                    <input type="tel" id="phone" required>
                 </div>
                 <div class="form-group">
                     <button type="submit" class="register-button">Register</button>

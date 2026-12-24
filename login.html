@@ -42,14 +42,15 @@
 
         <main class="main-content" id="mainContent">
             <h1>Login</h1>
-            <form id="loginForm">
+            <form onsubmit="return false;" autocomplete="off" id="loginForm">
+            <p>Demo only. Do not enter real passwords or personal details.</p>
                 <div class="form-group">
                     <label for="username">Username:</label>
-                    <input type="text" id="username" name="username" required>
+                    <input type="text" id="username" required>
                 </div>
                 <div class="form-group">
                     <label for="password">Password:</label>
-                    <input type="password" id="password" name="password" required>
+                    <input type="password" id="password" required>
                 </div>
                 <div class="form-group">
                     <button type="submit" class="login-button">Submit</button>

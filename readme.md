@@ -52,3 +52,5 @@ Contributions are welcome! If you have suggestions for improvements or new featu
 ## License
 
 This project is licensed under the MIT License.
+
+Login and registration are static UI demonstrations only. They do not create accounts or submit personal information; use dummy values only. No checkout or payment service is implemented.
